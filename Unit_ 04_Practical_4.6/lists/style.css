@@ -1,0 +1,24 @@
+body {
+  background-color: lightgreen;
+  font-family: "Times New Roman", serif;
+}
+h1 {
+  text-align: center;
+}
+li {
+  color: black;
+}
+.red {
+  color: red;
+  font-weight: bold;
+}
+nav {
+  background: white;
+  padding: 10px;
+  text-align: center;
+}
+nav a {
+  color: #2563eb;
+  font-weight: bold;
+  text-decoration: none;
+}

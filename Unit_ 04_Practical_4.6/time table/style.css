@@ -1,0 +1,42 @@
+body {
+  background-color: lightgreen;
+  font-family: "Times New Roman", serif;
+}
+h1 {
+  text-align: center;
+  color: #0f172a;
+}
+li {
+  color: black;
+}
+.red {
+  color: red;
+  font-weight: bold;
+}
+nav {
+  background: white;
+  padding: 12px;
+  text-align: center;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+nav a {
+  text-decoration: none;
+  color: #2563eb;
+  font-weight: bold;
+  margin: 0 5px;
+}
+table {
+  background: white;
+  width: 100%;
+  border-collapse: collapse;
+}
+th, td {
+  padding: 10px;
+  text-align: center;
+}
+img {
+  display: block;
+  margin: 10px auto;
+  border-radius: 10px;
+}
